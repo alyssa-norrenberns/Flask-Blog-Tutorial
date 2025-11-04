@@ -3,6 +3,8 @@ from flask import Flask, render_template, request, url_for, flash, redirect, abo
 
 # make a Flask application object called app
 app = Flask(__name__)
+
+# set up app to reload upon changes - used in development only
 app.config["DEBUG"] = True
 
 
@@ -24,8 +26,7 @@ def get_db_connection():
 @app.route('/')
 def index():
     
-    return "<h1>Welcome to My Blog</h1>"
-
+    return "<h1>Welcome to Alyssa's Blog</h1>"
 
 # route to create a post
 
